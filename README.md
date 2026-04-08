@@ -1,2 +1,9 @@
 # Testing
-Bryce &amp; Ethan Trial Running
+
+Bryce \& Ethan Trial Running
+
+
+
+Link to Turtle Tutorials:
+https://github.com/csdms/ivy/tree/main/lessons
+
